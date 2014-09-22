@@ -1,16 +1,10 @@
 - Install:
     ```
-    gnome-icon-theme* gnome-themes-standard gtk-quartz-engine
+    adwaita-icon-theme gnome-themes-standard gtk-quartz-engine
     ```
 
 - Set themes
-    - *~/.config/gtk-3.0/settings.ini*:
-
-        ```ini
-        [Settings]
-        gtk-theme-name = Adwaita
-        ```
-
+    - Gtk+3 defaults to Adwaita
     - *~/.gtkrc-2.0*:
 
         ```ini
