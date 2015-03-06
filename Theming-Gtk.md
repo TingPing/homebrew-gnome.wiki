@@ -1,6 +1,6 @@
 - Install:
     ```
-    adwaita-icon-theme gnome-themes-standard gtk-quartz-engine
+    adwaita-icon-theme gtk-quartz-engine
     ```
 
 - Set themes
